@@ -1,0 +1,23 @@
+{ const s = await figma.getNodeByIdAsync("S8");
+skeleton(s,7,6,"VIABILITY","S08 · THE BUSINESS",V.h["8"],V.src["8"]);
+const e1=exh(s,48,238,560,350,"8.1","MARKET, BOTTOM-UP (₹ CR A YEAR)",{reserve:96}); pill(e1,0,10,"MODEL",{right:546});
+nest(e1,150,334,[{d:276,fill:C.sky2,label:"TAM",tc:C.navy},{d:180,fill:C.blue,label:"SAM"},{d:90,fill:C.navy,label:"SOM"}]);
+const strip=t=>t.replace("₹","").replace(" Cr","");
+table(e1,306,56,[116,124],["Layer","₹ Cr"],[["TAM",strip(V.tam)],["SAM",strip(V.sam)],["SOM, Y3",strip(V.som)]],{hh:36,rh:36,name:"tss",align:["LEFT","RIGHT"]});
+txt(e1,306,214,"Cities by sites, highways by km, Maruti by assists, crews by jobs.",{f:"tab",size:20,color:C.slate,w:240});
+const e2=exh(s,620,238,600,350,"8.2","REVENUE BY LAYER, YEARS 1 TO 5 (₹ CR, BASE)",{reserve:96}); pill(e2,0,10,"MODEL",{right:586});
+[["Cities",C.navy],["Highways",C.blue],["Maruti",C.amber],["Tow",C.green]].forEach((l,i)=>{ rect(e2,14+i*140,58,18,18,l[1],{stroke:C.ink,sw:1,name:"SW"}); txt(e2,38+i*140,52,l[0],{f:"tabS",size:20}); });
+cols(e2,14,84,572,258,["Y1","Y2","Y3","Y4","Y5"],[{color:C.navy,values:V.rev.map(r=>r[0])},{color:C.blue,values:V.rev.map(r=>r[1])},{color:C.amber,values:V.rev.map(r=>r[2])},{color:C.green,values:V.rev.map(r=>r[3])}],{totals:V.rev.map(r=>r[4].toFixed(1)),bw:66});
+const e3=exh(s,1232,238,640,350,"8.3","UNIT ECONOMICS OF ONE CITY CONTRACT",{reserve:96}); pill(e3,0,10,"MODEL",{right:626});
+table(e3,14,50,[392,220],["Measure","Value"],V.unit,{hh:36,rh:36,name:"unit",align:["LEFT","RIGHT"],bold:[1]});
+const e4=exh(s,48,600,700,354,"8.4","PRICING: FOUR WAYS TO BUY PRAVAH");
+V.tiers.forEach((t,i)=>{ const f=frame(e4,14+(i%2)*342,52+Math.floor(i/2)*148,330,140,{fill:i===1?C.sky:C.paper,stroke:C.ink,sw:2,name:"TIER "+t[0]}); rect(f,0,0,330,5,[C.mute,C.blue,C.navy,C.amber][i],{name:"RULE"});
+  txt(f,14,12,t[0].toUpperCase(),{f:"cap",size:20,color:C.slate}); txt(f,14,38,t[1],{f:"num",size:40,color:C.navy,maxW:300,min:28}); txt(f,14,88,t[2],{f:"tab",size:20,w:304}); });
+const e5=exh(s,760,600,560,354,"8.5","GO-TO-MARKET FUNNEL, FIRST 3 YEARS",{reserve:110}); pill(e5,0,10,"TARGET",{right:546});
+funnel(e5,14,54,532,[{t:V.cities167+" camera cities in scope"},{t:"20 command centres briefed"},{t:"6 free pilots, shadow mode"},{t:"2 paying cities",tc:C.ink,color:SEQ[2]},{t:"200 sites live",tc:C.ink,color:C.amber}],{th:52,gap:8,minW:250});
+const e6=exh(s,1332,600,540,354,"8.6","HARD TO COPY: PARITY AND 7 POWERS");
+const YN={Yes:{t:"Yes",f:C.green,tc:C.paper},Part:{t:"Part",f:C.amberT,tc:C.amberD},No:{t:"No",f:C.redT,tc:C.red}};
+heat(e6,14,48,V.parity.rows.map(r=>r[0]),V.parity.cols,V.parity.rows.map(r=>r.slice(1).map(v=>YN[v])),{lw:176,cw:84,rh:30,hh:30,corner:"Who",name:"parity"});
+[[["Cornered resource: ","N"],["a record of why jams start",""]],[["Process power: ","N"],["minutes, not hours, to clear",""]],[["Switching cost: ","N"],["rules tuned to each city",""]]].forEach((q,i)=>rich(e6,14,238+36*i,512,q,{f:"semi",size:20}));
+concl(s,"CONCLUSIVELY",[["The plan, not yet tested with a buyer: ","Y"],["cities pay per site, highways per km, Maruti per assist and crews per job, on cameras already bought.",""]]);
+results.push({slide:s.id,total:s.findAll(()=>true).length}); }

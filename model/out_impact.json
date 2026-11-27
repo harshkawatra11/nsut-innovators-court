@@ -1,0 +1,491 @@
+{
+ "hash": "54e2c10e30",
+ "pilot_bcr": {
+  "bear": 3.0,
+  "base": 28.9,
+  "bull": 80.5
+ },
+ "pilot_net_cr": {
+  "bear": 1.26,
+  "base": 23.54,
+  "bull": 92.52
+ },
+ "pilot_ben_cr": {
+  "bear": 1.9,
+  "base": 24.38,
+  "bull": 93.68
+ },
+ "pilot_cost_cr": {
+  "bear": 0.64,
+  "base": 0.84,
+  "bull": 1.16
+ },
+ "pilot_lakh_ph": {
+  "bear": 1.4,
+  "base": 15.5,
+  "bull": 48.5
+ },
+ "pilot_parts_cr": {
+  "ben_merge": 4.99,
+  "ben_clear": 17.85,
+  "ben_map": 1.54
+ },
+ "pilot_fuel_kl": 583,
+ "merge_bcr": {
+  "bear": 2.0,
+  "base": 17.5,
+  "bull": 69.7
+ },
+ "block_bcr": {
+  "bear": 3.7,
+  "base": 34.6,
+  "bull": 85.9
+ },
+ "merge_vh_day": [
+  135,
+  25
+ ],
+ "block_vh_event": [
+  443,
+  88,
+  57
+ ],
+ "merge_ben_lakh": 83.2,
+ "block_ben_lakh": 97.0,
+ "merge_cost_lakh": 4.74,
+ "block_cost_lakh": 2.8,
+ "merge_costs_lakh": {
+  "licence": 1.8,
+  "ops": 1.0,
+  "barrier": 1.94
+ },
+ "block_costs_lakh": {
+  "licence": 1.8,
+  "ops": 1.0,
+  "barrier": 0.0
+ },
+ "hw_person_h": 2500,
+ "hw_ben_lakh": 3.0,
+ "trace_block": [
+  [
+   0.0,
+   75.0,
+   150.0,
+   225.0,
+   300.0,
+   375.0,
+   450.0,
+   525.0,
+   600.0,
+   675.0,
+   575.0,
+   475.0,
+   375.0,
+   275.0,
+   175.0,
+   75.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   75.0,
+   150.0,
+   225.0,
+   300.0,
+   200.0,
+   100.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ ],
+ "tornado": [
+  {
+   "key": "b_demand",
+   "label": "Corridor demand at a blockage",
+   "lo": 11.3,
+   "hi": 81.8,
+   "swing": 70.47
+  },
+  {
+   "key": "b_min_today",
+   "label": "Minutes a lane stays blocked today",
+   "lo": 14.2,
+   "hi": 49.4,
+   "swing": 35.11
+  },
+  {
+   "key": "b_events",
+   "label": "Lane-blocking stops per segment a year",
+   "lo": 17.4,
+   "hi": 51.8,
+   "swing": 34.44
+  },
+  {
+   "key": "m_peak_h",
+   "label": "Peak hours a day at the merge",
+   "lo": 24.4,
+   "hi": 46.6,
+   "swing": 22.16
+  },
+  {
+   "key": "vot",
+   "label": "Value of travel time",
+   "lo": 21.5,
+   "hi": 43.6,
+   "swing": 22.08
+  },
+  {
+   "key": "b_cap_blocked",
+   "label": "Capacity with one lane blocked",
+   "lo": 19.4,
+   "hi": 37.9,
+   "swing": 18.47
+  },
+  {
+   "key": "m_drop",
+   "label": "Capacity lost to disorderly merging",
+   "lo": 24.6,
+   "hi": 39.1,
+   "swing": 14.45
+  },
+  {
+   "key": "licence_rs",
+   "label": "PRAVAH licence per site",
+   "lo": 21.1,
+   "hi": 35.4,
+   "swing": 14.33
+  }
+ ],
+ "inputs": [
+  [
+   "m_cap",
+   "Merge capacity, free flow",
+   "veh/h",
+   3000,
+   2400,
+   3600,
+   "A01"
+  ],
+  [
+   "m_peak_ratio",
+   "Peak demand over merge capacity",
+   "ratio",
+   0.96,
+   0.95,
+   1.0,
+   "A02"
+  ],
+  [
+   "m_break",
+   "Demand share at which merging turns disorderly",
+   "ratio",
+   0.95,
+   0.95,
+   0.95,
+   "A34"
+  ],
+  [
+   "m_peak_h",
+   "Peak hours a day at the merge",
+   "h/day",
+   2,
+   1,
+   4,
+   "A03"
+  ],
+  [
+   "m_off_ratio",
+   "Off-peak demand over capacity",
+   "ratio",
+   0.6,
+   0.5,
+   0.7,
+   "A04"
+  ],
+  [
+   "m_drop",
+   "Capacity lost to disorderly merging",
+   "share",
+   0.08,
+   0.05,
+   0.15,
+   "A05"
+  ],
+  [
+   "m_recover",
+   "Share of that loss turn-taking wins back",
+   "share",
+   0.4,
+   0.3,
+   0.8,
+   "A06"
+  ],
+  [
+   "days",
+   "Working days a year",
+   "days",
+   300,
+   250,
+   330,
+   "A07"
+  ],
+  [
+   "b_demand",
+   "Corridor demand at a blockage",
+   "veh/h",
+   2400,
+   1800,
+   3000,
+   "A08"
+  ],
+  [
+   "b_cap",
+   "Corridor capacity, two lanes",
+   "veh/h",
+   3600,
+   3400,
+   3800,
+   "A09"
+  ],
+  [
+   "b_cap_blocked",
+   "Capacity with one lane blocked",
+   "veh/h",
+   1500,
+   1260,
+   1800,
+   "A10"
+  ],
+  [
+   "b_events",
+   "Lane-blocking stops per segment a year",
+   "events",
+   100,
+   50,
+   200,
+   "A11"
+  ],
+  [
+   "b_min_today",
+   "Minutes a lane stays blocked today",
+   "min",
+   45,
+   30,
+   60,
+   "A12"
+  ],
+  [
+   "b_min_pravah",
+   "Minutes blocked with PRAVAH",
+   "min",
+   20,
+   15,
+   30,
+   "A13"
+  ],
+  [
+   "b_divert",
+   "Share of arriving traffic that reroutes on a map alert",
+   "share",
+   0.1,
+   0.0,
+   0.2,
+   "A14"
+  ],
+  [
+   "occ",
+   "Persons per vehicle, mixed traffic",
+   "persons",
+   1.6,
+   1.3,
+   2.0,
+   "A15"
+  ],
+  [
+   "vot",
+   "Value of travel time",
+   "Rs/person-h",
+   120,
+   80,
+   200,
+   "A16"
+  ],
+  [
+   "idle_lph",
+   "Fuel burnt in a queue",
+   "L/veh-h",
+   0.6,
+   0.4,
+   0.9,
+   "A17"
+  ],
+  [
+   "fuel_rs",
+   "Fuel price",
+   "Rs/L",
+   95,
+   90,
+   105,
+   "A18"
+  ],
+  [
+   "co2_rs_t",
+   "Shadow price of CO2",
+   "Rs/t",
+   1500,
+   0,
+   3000,
+   "A19"
+  ],
+  [
+   "h_breakdowns",
+   "Breakdowns per 100 km of expressway a year",
+   "events",
+   1500,
+   800,
+   3000,
+   "A20"
+  ],
+  [
+   "h_wait_today",
+   "Wait for help on an expressway today",
+   "min",
+   75,
+   45,
+   120,
+   "A21"
+  ],
+  [
+   "h_wait_pravah",
+   "Wait for help with PRAVAH",
+   "min",
+   35,
+   25,
+   50,
+   "A22"
+  ],
+  [
+   "h_persons",
+   "People in a stranded car",
+   "persons",
+   2.5,
+   2.0,
+   3.5,
+   "A23"
+  ],
+  [
+   "cams_site",
+   "Camera streams per site",
+   "streams",
+   3,
+   2,
+   6,
+   "A24"
+  ],
+  [
+   "streams_gpu",
+   "Streams one shared GPU serves",
+   "streams",
+   12,
+   6,
+   24,
+   "A25"
+  ],
+  [
+   "gpu_rs_month",
+   "Shared GPU cost",
+   "Rs/month",
+   35000,
+   20000,
+   50000,
+   "A26"
+  ],
+  [
+   "licence_rs",
+   "PRAVAH licence per site",
+   "Rs/yr",
+   180000,
+   120000,
+   300000,
+   "A27"
+  ],
+  [
+   "ops_rs",
+   "Operations and approval desk share",
+   "Rs/yr",
+   100000,
+   60000,
+   150000,
+   "A28"
+  ],
+  [
+   "barrier_capex",
+   "Two barriers, two lights, controller, install",
+   "Rs",
+   800000,
+   500000,
+   1500000,
+   "A29"
+  ],
+  [
+   "barrier_life",
+   "Barrier kit life",
+   "years",
+   7,
+   5,
+   10,
+   "A30"
+  ],
+  [
+   "barrier_om",
+   "Barrier upkeep a year, share of capex",
+   "share",
+   0.1,
+   0.06,
+   0.15,
+   "A31"
+  ],
+  [
+   "n_merges",
+   "Pilot merges",
+   "sites",
+   6,
+   4,
+   10,
+   "A32"
+  ],
+  [
+   "n_segments",
+   "Pilot corridor segments",
+   "sites",
+   20,
+   10,
+   30,
+   "A33"
+  ]
+ ]
+}

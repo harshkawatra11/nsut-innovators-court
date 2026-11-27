@@ -1,0 +1,343 @@
+{
+ "_note": "PRAVAH v3 impact inputs. base/low/high drive the tornado; bear/bull drive scenarios. Every value is a planning default until lanes N1 to N5 confirm or replace it (record each change in research/raw/numbers.md under '## v3 model inputs').",
+ "m_cap": {
+  "label": "Merge capacity, free flow",
+  "unit": "veh/h",
+  "base": 3000,
+  "low": 2400,
+  "high": 3600,
+  "bear": 3000,
+  "bull": 3000,
+  "tag": "A01"
+ },
+ "m_peak_ratio": {
+  "label": "Peak demand over merge capacity",
+  "unit": "ratio",
+  "base": 0.96,
+  "low": 0.95,
+  "high": 1.0,
+  "bear": 0.955,
+  "bull": 0.97,
+  "tag": "A02"
+ },
+ "m_break": {
+  "label": "Demand share at which merging turns disorderly",
+  "unit": "ratio",
+  "base": 0.95,
+  "low": 0.95,
+  "high": 0.95,
+  "bear": 0.95,
+  "bull": 0.95,
+  "tag": "A34"
+ },
+ "m_peak_h": {
+  "label": "Peak hours a day at the merge",
+  "unit": "h/day",
+  "base": 2,
+  "low": 1,
+  "high": 4,
+  "bear": 1.5,
+  "bull": 2.5,
+  "tag": "A03"
+ },
+ "m_off_ratio": {
+  "label": "Off-peak demand over capacity",
+  "unit": "ratio",
+  "base": 0.6,
+  "low": 0.5,
+  "high": 0.7,
+  "bear": 0.6,
+  "bull": 0.6,
+  "tag": "A04"
+ },
+ "m_drop": {
+  "label": "Capacity lost to disorderly merging",
+  "unit": "share",
+  "base": 0.08,
+  "low": 0.05,
+  "high": 0.15,
+  "bear": 0.06,
+  "bull": 0.09,
+  "tag": "A05"
+ },
+ "m_recover": {
+  "label": "Share of that loss turn-taking wins back",
+  "unit": "share",
+  "base": 0.4,
+  "low": 0.3,
+  "high": 0.8,
+  "bear": 0.3,
+  "bull": 0.5,
+  "tag": "A06"
+ },
+ "days": {
+  "label": "Working days a year",
+  "unit": "days",
+  "base": 300,
+  "low": 250,
+  "high": 330,
+  "bear": 280,
+  "bull": 310,
+  "tag": "A07"
+ },
+ "b_demand": {
+  "label": "Corridor demand at a blockage",
+  "unit": "veh/h",
+  "base": 2400,
+  "low": 1800,
+  "high": 3000,
+  "bear": 2200,
+  "bull": 2500,
+  "tag": "A08"
+ },
+ "b_cap": {
+  "label": "Corridor capacity, two lanes",
+  "unit": "veh/h",
+  "base": 3600,
+  "low": 3400,
+  "high": 3800,
+  "bear": 3600,
+  "bull": 3600,
+  "tag": "A09"
+ },
+ "b_cap_blocked": {
+  "label": "Capacity with one lane blocked",
+  "unit": "veh/h",
+  "base": 1500,
+  "low": 1260,
+  "high": 1800,
+  "bear": 1600,
+  "bull": 1500,
+  "tag": "A10"
+ },
+ "b_events": {
+  "label": "Lane-blocking stops per segment a year",
+  "unit": "events",
+  "base": 100,
+  "low": 50,
+  "high": 200,
+  "bear": 60,
+  "bull": 120,
+  "tag": "A11"
+ },
+ "b_min_today": {
+  "label": "Minutes a lane stays blocked today",
+  "unit": "min",
+  "base": 45,
+  "low": 30,
+  "high": 60,
+  "bear": 40,
+  "bull": 48,
+  "tag": "A12"
+ },
+ "b_min_pravah": {
+  "label": "Minutes blocked with PRAVAH",
+  "unit": "min",
+  "base": 20,
+  "low": 15,
+  "high": 30,
+  "bear": 28,
+  "bull": 18,
+  "tag": "A13"
+ },
+ "b_divert": {
+  "label": "Share of arriving traffic that reroutes on a map alert",
+  "unit": "share",
+  "base": 0.1,
+  "low": 0.0,
+  "high": 0.2,
+  "bear": 0.05,
+  "bull": 0.15,
+  "tag": "A14"
+ },
+ "occ": {
+  "label": "Persons per vehicle, mixed traffic",
+  "unit": "persons",
+  "base": 1.6,
+  "low": 1.3,
+  "high": 2.0,
+  "bear": 1.4,
+  "bull": 1.7,
+  "tag": "A15"
+ },
+ "vot": {
+  "label": "Value of travel time",
+  "unit": "Rs/person-h",
+  "base": 120,
+  "low": 80,
+  "high": 200,
+  "bear": 100,
+  "bull": 150,
+  "tag": "A16"
+ },
+ "idle_lph": {
+  "label": "Fuel burnt in a queue",
+  "unit": "L/veh-h",
+  "base": 0.6,
+  "low": 0.4,
+  "high": 0.9,
+  "bear": 0.5,
+  "bull": 0.7,
+  "tag": "A17"
+ },
+ "fuel_rs": {
+  "label": "Fuel price",
+  "unit": "Rs/L",
+  "base": 95,
+  "low": 90,
+  "high": 105,
+  "bear": 95,
+  "bull": 100,
+  "tag": "A18"
+ },
+ "co2_rs_t": {
+  "label": "Shadow price of CO2",
+  "unit": "Rs/t",
+  "base": 1500,
+  "low": 0,
+  "high": 3000,
+  "bear": 1500,
+  "bull": 2000,
+  "tag": "A19"
+ },
+ "h_breakdowns": {
+  "label": "Breakdowns per 100 km of expressway a year",
+  "unit": "events",
+  "base": 1500,
+  "low": 800,
+  "high": 3000,
+  "bear": 1000,
+  "bull": 2000,
+  "tag": "A20"
+ },
+ "h_wait_today": {
+  "label": "Wait for help on an expressway today",
+  "unit": "min",
+  "base": 75,
+  "low": 45,
+  "high": 120,
+  "bear": 60,
+  "bull": 90,
+  "tag": "A21"
+ },
+ "h_wait_pravah": {
+  "label": "Wait for help with PRAVAH",
+  "unit": "min",
+  "base": 35,
+  "low": 25,
+  "high": 50,
+  "bear": 45,
+  "bull": 30,
+  "tag": "A22"
+ },
+ "h_persons": {
+  "label": "People in a stranded car",
+  "unit": "persons",
+  "base": 2.5,
+  "low": 2.0,
+  "high": 3.5,
+  "bear": 2.2,
+  "bull": 2.8,
+  "tag": "A23"
+ },
+ "cams_site": {
+  "label": "Camera streams per site",
+  "unit": "streams",
+  "base": 3,
+  "low": 2,
+  "high": 6,
+  "bear": 4,
+  "bull": 3,
+  "tag": "A24"
+ },
+ "streams_gpu": {
+  "label": "Streams one shared GPU serves",
+  "unit": "streams",
+  "base": 12,
+  "low": 6,
+  "high": 24,
+  "bear": 8,
+  "bull": 20,
+  "tag": "A25"
+ },
+ "gpu_rs_month": {
+  "label": "Shared GPU cost",
+  "unit": "Rs/month",
+  "base": 35000,
+  "low": 20000,
+  "high": 50000,
+  "bear": 45000,
+  "bull": 25000,
+  "tag": "A26"
+ },
+ "licence_rs": {
+  "label": "PRAVAH licence per site",
+  "unit": "Rs/yr",
+  "base": 180000,
+  "low": 120000,
+  "high": 300000,
+  "bear": 240000,
+  "bull": 180000,
+  "tag": "A27"
+ },
+ "ops_rs": {
+  "label": "Operations and approval desk share",
+  "unit": "Rs/yr",
+  "base": 100000,
+  "low": 60000,
+  "high": 150000,
+  "bear": 120000,
+  "bull": 80000,
+  "tag": "A28"
+ },
+ "barrier_capex": {
+  "label": "Two barriers, two lights, controller, install",
+  "unit": "Rs",
+  "base": 800000,
+  "low": 500000,
+  "high": 1500000,
+  "bear": 1200000,
+  "bull": 600000,
+  "tag": "A29"
+ },
+ "barrier_life": {
+  "label": "Barrier kit life",
+  "unit": "years",
+  "base": 7,
+  "low": 5,
+  "high": 10,
+  "bear": 6,
+  "bull": 8,
+  "tag": "A30"
+ },
+ "barrier_om": {
+  "label": "Barrier upkeep a year, share of capex",
+  "unit": "share",
+  "base": 0.1,
+  "low": 0.06,
+  "high": 0.15,
+  "bear": 0.12,
+  "bull": 0.08,
+  "tag": "A31"
+ },
+ "n_merges": {
+  "label": "Pilot merges",
+  "unit": "sites",
+  "base": 6,
+  "low": 4,
+  "high": 10,
+  "bear": 4,
+  "bull": 10,
+  "tag": "A32"
+ },
+ "n_segments": {
+  "label": "Pilot corridor segments",
+  "unit": "sites",
+  "base": 20,
+  "low": 10,
+  "high": 30,
+  "bear": 10,
+  "bull": 30,
+  "tag": "A33"
+ }
+}

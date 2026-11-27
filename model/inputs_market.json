@@ -1,0 +1,149 @@
+{
+ "_note": "PRAVAH v3 market inputs, bottom-up by named counts. Planning defaults until lanes N4 and N5 confirm or replace them.",
+ "city_tam_sites": {
+  "v": 5400,
+  "tag": "A40",
+  "why": "choke merges plus busy corridor segments across the camera cities (about 60 sites a city in 132 cities)"
+ },
+ "city_sam_sites": {
+  "v": {
+   "Delhi": 233,
+   "Bengaluru": 246,
+   "Mumbai": 200,
+   "Hyderabad": 150,
+   "Chennai": 120,
+   "Pune": 120,
+   "Gurugram": 60
+  },
+  "tag": "A41",
+  "why": "seven cities with a live command centre and camera network"
+ },
+ "city_som_sites_y3": {
+  "v": 200,
+  "tag": "A42"
+ },
+ "barrier_kits_share": {
+  "v": 0.25,
+  "tag": "A43",
+  "why": "share of city sites that are merges needing a barrier kit"
+ },
+ "barrier_margin_rs": {
+  "v": 150000,
+  "tag": "A44",
+  "why": "PRAVAH margin on supplying and installing one barrier kit"
+ },
+ "hw_tam_km": {
+  "v": 52647,
+  "tag": "A45",
+  "why": "access-controlled expressway and high-traffic national highway km with incident cameras"
+ },
+ "hw_sam_km": {
+  "v": 3052,
+  "tag": "A46"
+ },
+ "hw_som_km_y3": {
+  "v": 300,
+  "tag": "A47"
+ },
+ "hw_price_km": {
+  "v": 30000,
+  "tag": "A48",
+  "why": "Rs a km a year for stalled-vehicle detection and help dispatch"
+ },
+ "rsa_tam_calls": {
+  "v": 115200,
+  "tag": "A49",
+  "why": "Maruti roadside-assistance calls a year"
+ },
+ "rsa_sam_share": {
+  "v": 0.4,
+  "tag": "A50",
+  "why": "share of calls inside PRAVAH cities and corridors"
+ },
+ "rsa_som_calls_y3": {
+  "v": 12000,
+  "tag": "A51"
+ },
+ "rsa_fee_rs": {
+  "v": 150,
+  "tag": "A52",
+  "why": "Rs per assisted breakdown routed by PRAVAH"
+ },
+ "tow_tam_jobs": {
+  "v": 1500000,
+  "tag": "A53",
+  "why": "tow, crane and JCB clearance jobs a year in the camera cities"
+ },
+ "tow_sam_share": {
+  "v": 0.3,
+  "tag": "A54"
+ },
+ "tow_som_jobs_y3": {
+  "v": 45000,
+  "tag": "A55"
+ },
+ "tow_fee_rs": {
+  "v": 100,
+  "tag": "A56",
+  "why": "Rs per job booked through the PRAVAH app, paid by the operator"
+ },
+ "ramp_sites": {
+  "v": [
+   26,
+   80,
+   200,
+   450,
+   800
+  ],
+  "tag": "A57"
+ },
+ "ramp_hw_km": {
+  "v": [
+   0,
+   60,
+   300,
+   800,
+   1500
+  ],
+  "tag": "A58"
+ },
+ "ramp_rsa_calls": {
+  "v": [
+   0,
+   3000,
+   12000,
+   25000,
+   40000
+  ],
+  "tag": "A59"
+ },
+ "ramp_tow_jobs": {
+  "v": [
+   1500,
+   12000,
+   45000,
+   120000,
+   240000
+  ],
+  "tag": "A60"
+ },
+ "city_acv_sites": {
+  "v": 100,
+  "tag": "A61",
+  "why": "sites in one city contract"
+ },
+ "cac_city_rs": {
+  "v": 6000000,
+  "tag": "A62",
+  "why": "presales Rs 30 lakh plus a free 90-day pilot Rs 30 lakh"
+ },
+ "contract_years": {
+  "v": 5,
+  "tag": "A63"
+ },
+ "support_rs_site": {
+  "v": 20000,
+  "tag": "A64",
+  "why": "PRAVAH support cost per site a year"
+ }
+}

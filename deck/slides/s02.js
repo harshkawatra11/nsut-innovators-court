@@ -1,0 +1,31 @@
+{ const s = await figma.getNodeByIdAsync("S2");
+skeleton(s,1,0,"ALL FIVE ROUND 1 CRITERIA","S02 · THE ANSWER",V.h["2"],V.src["2"]);
+lane(s,48,238,228,"THE PROBLEM",C.red); lane(s,48,476,232,"THE ANSWER",C.navy); lane(s,48,718,236,"THE PAYOFF",C.green);
+const a1=exh(s,96,238,560,228,"2.1","WHERE A CITY'S HOURS GO",{accent:C.red});
+[[V.tomtom[0][1]+" min","to drive 10 km in "+V.tomtom[0][0]+" at rush hour"],[V.cong_cost,"lost to jams a year in four metros"],[V.choke_share+"%","of congestion: chokes, incidents (US data)"]].forEach((r,i)=>{ const y=52+56*i;
+  txt(a1,14,y+4,r[0],{f:"num",size:30,color:C.red,maxW:236,min:24,name:"KPI num"}); txt(a1,262,y,r[1],{f:"semi",size:21,w:284}); });
+const a2=exh(s,668,238,600,228,"2.2","WHY THE OBVIOUS FIXES STALL",{accent:C.red});
+table(a2,14,48,[196,376],["Obvious fix","Why it stalls"],[["Smarter signals","poor timing: "+V.sources[4][1]+"% of jams (US)"],["Wider roads","a flyover can move the merge"],["More challans","a fine weeks later moves no bus"],["Driver apps","an app tows no stalled bus"]],{hh:34,rh:34,name:"stall",rc:[null,null,null,null]});
+const a3=exh(s,1280,238,592,228,"2.3","WHO SEES A JAM, WHO CLEARS IT",{accent:C.red});
+const YN={Yes:{t:"Yes",f:C.green,tc:C.paper},Part:{t:"Part",f:C.amberT,tc:C.amberD},No:{t:"No",f:C.redT,tc:C.red}};
+heat(a3,14,46,["City cameras","Traffic police","Map apps","Tow operators","PRAVAH"],["Sees","Why","Clears","Tells"],[["Yes","No","No","No"],["Part","Part","Yes","No"],["Part","No","No","Yes"],["No","No","Yes","No"],["Yes","Yes","Yes","Yes"]].map(r=>r.map(v=>YN[v])),{lw:212,cw:88,rh:30,hh:30,corner:"Who",name:"who"});
+const b1=exh(s,96,476,1180,232,"2.4","THE LOOP: SEE, FIND, PROPOSE, APPROVE, CONFIRM",{layer:true});
+[["SEE","City camera","a queue grows or a vehicle stops"],["FIND","Software","names the cause from the feed"],["PROPOSE","Software","barrier turns, nearest tow, map alert"],["APPROVE","Duty officer","one tap; name and time logged"],["CONFIRM","Same camera","traffic moving; clear time kept"]].forEach((r,i)=>{ const x=14+i*232, ap=i===3;
+  const f=frame(b1,x,52,218,140,{fill:ap?C.amberT:C.paper,stroke:C.ink,sw:2,name:"STEP "+r[0]}); const hd=frame(f,0,0,218,34,{fill:ap?C.amber:C.navy,name:"HEAD"});
+  txt(hd,10,0,(i+1)+"  "+r[0],{f:"cap",size:21,color:ap?C.ink:C.paper,cy:17}); txt(f,10,38,r[1],{f:"bold",size:21,color:ap?C.amberD:C.blue,maxW:200}); txt(f,10,64,r[2],{f:"tab",size:20,w:202});
+  if(i<4) arrow(b1,x+219,118,x+231,118,C.ink,2.5,8); });
+seg(b1,123,192,123,200,C.navy,2); seg(b1,1053,192,1053,200,C.navy,2); seg(b1,123,200,1053,200,C.navy,2,[8,6]);
+txt(b1,0,203,"Every confirmed clearance feeds tomorrow's jam map",{f:"tabB",size:20,color:C.navy,cx:588});
+const b2=exh(s,1288,476,584,232,"2.5","FOUR CAUSES, FOUR FIXES");
+table(b2,14,48,[210,346],["Cause","What PRAVAH does"],[["Merge chokes","roads take turns at barriers"],["Breakdown","nearest tow or crane sent"],["Parked in lane","tow sent, owner told by police"],["Roadwork","maps reroute drivers first"]],{hh:34,rh:36,name:"fixes"});
+const c1=exh(s,96,718,560,236,"2.6","HOURS GIVEN BACK A YEAR (LAKH)",{accent:C.green,reserve:96}); pill(c1,0,10,"MODEL",{right:546});
+hbars(c1,14,52,532,[{label:"Bear",value:parseFloat(V.lakh_ph.bear),text:V.lakh_ph.bear,color:C.mute},{label:"Base",value:parseFloat(V.lakh_ph.base),text:V.lakh_ph.base,color:C.green},{label:"Bull",value:parseFloat(V.lakh_ph.bull),text:V.lakh_ph.bull,color:C.navy}],{lw:80,rh:38,bh:22,vw:70});
+note(c1,14,178,532,"Pilot: ",V.n_sites+" sites in "+V.pilot_area,{bar:C.green,lc:"G"});
+const c2=exh(s,668,718,600,236,"2.7","WHAT IT COSTS, WHAT ROADS GAIN",{accent:C.green,reserve:96}); pill(c2,0,10,"MODEL",{right:586});
+[["₹"+V.licence_l+" L","licence per site a year"],["₹1 → ₹"+V.bcr.base,"per ₹1; bear "+V.bcr.bear],[V.min_today+" → "+V.min_pravah+" min","blocked: assumed, goal"],["₹"+V.net_cr+" Cr","net road value a year"]].forEach((t,i)=>{
+  const f=frame(c2,14+(i%2)*292,52+Math.floor(i/2)*90,280,82,{fill:i===1?C.greenT:C.paper,stroke:C.ink,sw:2,name:"TILE "+i});
+  txt(f,12,4,t[0],{f:"num",size:30,color:i===1?C.greenD:C.navy,maxW:256,min:24}); txt(f,12,48,t[1],{f:"semi",size:20,maxW:256}); });
+const c3=exh(s,1280,718,592,236,"2.8","WHERE EACH ROUND 1 ASK IS ANSWERED");
+table(c3,14,48,[420,144],["Round 1 criterion","Slides"],[["Problem relevance, user need","3, 4"],["Business impact, user value","4, 5, 7"],["Technical feasibility, scale","6, 9"],["Viability","8"],["Desirability for mobility","4, 5"]],{hh:30,rh:30,name:"criteria",align:["LEFT","CENTER"]});
+concl(s,"CONCLUSIVELY",[["Do not retime every signal. ","Y"],["Clear the one spot that jams, in minutes, with tools the city already owns.",""]]);
+results.push({slide:s.id,total:s.findAll(()=>true).length}); }

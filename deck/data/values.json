@@ -1,0 +1,758 @@
+{
+"bcr": {
+"bear": "3.0",
+"base": "28.9",
+"bull": "80.5"
+},
+"merge_bcr": {
+"bear": "2.0",
+"base": "17.5",
+"bull": "69.7"
+},
+"block_bcr": {
+"bear": "3.7",
+"base": "34.6",
+"bull": "85.9"
+},
+"lakh_ph": {
+"bear": "1.4",
+"base": "15.5",
+"bull": "48.5"
+},
+"net_cr": "23.5",
+"ben_cr": "24.4",
+"cost_cr": "0.84",
+"wf": [
+[
+"Merges",
+4.99
+],
+[
+"Faster clearing",
+17.85
+],
+[
+"Map alerts",
+1.54
+],
+[
+"Cost",
+-0.84
+],
+[
+"Net",
+23.54
+]
+],
+"block_vh": [
+443,
+88,
+57
+],
+"block_cut_pct": "80",
+"map_cut_pct": "35",
+"merge_vh": [
+135,
+25
+],
+"fuel_kl": "583",
+"flow": [
+[
+"Two lanes, clear",
+3600
+],
+[
+"One lane blocked",
+1500
+],
+[
+"Merge, orderly",
+3000
+],
+[
+"Merge, disorderly",
+2760
+]
+],
+"trace": [
+[
+0.0,
+75.0,
+150.0,
+225.0,
+300.0,
+375.0,
+450.0,
+525.0,
+600.0,
+675.0,
+575.0,
+475.0,
+375.0,
+275.0,
+175.0,
+75.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+[
+0.0,
+75.0,
+150.0,
+225.0,
+300.0,
+200.0,
+100.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+],
+"drain": [
+"80",
+"35"
+],
+"peak_q": "675",
+"min_today": "45",
+"min_pravah": "20",
+"n_merges": "6",
+"n_segments": "20",
+"n_sites": "26",
+"licence_l": "1.8",
+"divert_pct": "10",
+"hw_wait": [
+"75",
+"35"
+],
+"torn": [
+[
+"Corridor traffic",
+11.3,
+81.8
+],
+[
+"Minutes blocked today",
+14.2,
+49.4
+],
+[
+"Blockages a year",
+17.4,
+51.8
+],
+[
+"Merge peak hours",
+24.4,
+46.6
+],
+[
+"Value of time",
+21.5,
+43.6
+],
+[
+"Flow past a block",
+19.4,
+37.9
+]
+],
+"scen": [
+[
+"Benefit, ₹ Cr a year",
+"1.9",
+"24.4",
+"93.7"
+],
+[
+"Cost, ₹ Cr a year",
+"0.64",
+"0.84",
+"1.16"
+],
+[
+"Benefit per ₹1, pilot",
+"3.0",
+"28.9",
+"80.5"
+],
+[
+"Per ₹1, one merge",
+"2.0",
+"17.5",
+"69.7"
+],
+[
+"Per ₹1, one segment",
+"3.7",
+"34.6",
+"85.9"
+],
+[
+"Person-hours, lakh",
+"1.4",
+"15.5",
+"48.5"
+]
+],
+"concl7": [
+[
+"₹28.9 of road-user value per rupee, ₹3.0 in the bear case: ",
+"Y"
+],
+[
+"Corridor traffic and minutes blocked today move it most; the pilot measures both.",
+""
+]
+],
+"inputs": [
+[
+"Peak hours a day at the merge",
+"2",
+"1",
+"4"
+],
+[
+"Capacity lost to disorderly merging",
+"0.08",
+"0.05",
+"0.15"
+],
+[
+"Share of that loss turn-taking wins back",
+"0.4",
+"0.3",
+"0.8"
+],
+[
+"Corridor demand at a blockage",
+"2,400",
+"1,800",
+"3,000"
+],
+[
+"Capacity with one lane blocked",
+"1,500",
+"1,260",
+"1,800"
+],
+[
+"Lane-blocking stops per segment a year",
+"100",
+"50",
+"200"
+],
+[
+"Minutes a lane stays blocked today",
+"45",
+"30",
+"60"
+],
+[
+"Minutes blocked with PRAVAH",
+"20",
+"15",
+"30"
+],
+[
+"Value of travel time",
+"120",
+"80",
+"200"
+],
+[
+"PRAVAH licence per site",
+"1,80,000",
+"1,20,000",
+"3,00,000"
+]
+],
+"tam": "₹276 Cr",
+"sam": "₹36 Cr",
+"som": "₹5.3 Cr",
+"layers": [
+[
+"Cities (sites)",
+101.2,
+21.2,
+3.8
+],
+[
+"Highways (km)",
+157.9,
+9.2,
+0.9
+],
+[
+"Maruti (assists)",
+1.7,
+0.7,
+0.2
+],
+[
+"Tow and JCB (jobs)",
+15.0,
+4.5,
+0.5
+]
+],
+"rev": [
+[
+0.49,
+0.0,
+0.0,
+0.01,
+0.5
+],
+[
+1.5,
+0.18,
+0.04,
+0.12,
+1.84
+],
+[
+3.75,
+0.9,
+0.18,
+0.45,
+5.28
+],
+[
+8.44,
+2.4,
+0.38,
+1.2,
+12.41
+],
+[
+15.0,
+4.5,
+0.6,
+2.4,
+22.5
+]
+],
+"unit": [
+[
+"ACV, one city of 100 sites",
+"₹1.80 Cr"
+],
+[
+"Gross margin, year 1",
+"31%"
+],
+[
+"Gross margin, year 3",
+"60%"
+],
+[
+"CAC: presales plus free pilot",
+"₹60 lakh"
+],
+[
+"CAC payback after go-live",
+"13.1 months"
+],
+[
+"Lifetime value, 5 years",
+"₹4.06 Cr"
+],
+[
+"LTV to CAC",
+"6.8x"
+]
+],
+"gm1": "31",
+"gm3": "60",
+"tiers": [
+[
+"Pilot",
+"₹0",
+"90 days, 26 sites, shadow mode"
+],
+[
+"Site",
+"₹1.8 L",
+"per merge or segment a year, hosting in"
+],
+[
+"Highway",
+"₹30,000",
+"per km a year; price untested"
+],
+[
+"Assist",
+"₹150",
+"per breakdown routed for Maruti"
+]
+],
+"tomtom": [
+[
+"Bengaluru",
+36.2
+],
+[
+"Kolkata",
+35.3
+],
+[
+"Pune",
+33.3
+],
+[
+"Mumbai",
+28.9
+],
+[
+"Delhi",
+24.0
+]
+],
+"cong_cost": "₹1.44 lakh Cr",
+"cities167": "132",
+"lit_det": "0.54 mAP50:95, 14 classes",
+"mix": [
+[
+"2W",
+40
+],
+[
+"Car",
+38
+],
+[
+"3W",
+8
+],
+[
+"Bus",
+4
+],
+[
+"Truck",
+10
+]
+],
+"team": [
+[
+"Harsh Kawatra",
+"Delhi Technological University (DTU)",
+"Team Leader"
+]
+],
+"waves": {
+"Delhi": 1,
+"Haryana": 1,
+"Karnataka": 2,
+"Maharashtra": 2,
+"Telangana": 2,
+"Tamil Nadu": 2,
+"Uttar Pradesh": 2,
+"Gujarat": 3,
+"Rajasthan": 3,
+"West Bengal": 3,
+"Punjab": 3,
+"Kerala": 3,
+"Madhya Pradesh": 3,
+"Andhra Pradesh": 3,
+"Odisha": 3,
+"Bihar": 3,
+"Chandigarh": 3
+},
+"sources": [
+[
+"Bottlenecks",
+40
+],
+[
+"Crashes, breakdowns",
+25
+],
+[
+"Bad weather",
+15
+],
+[
+"Work zones",
+10
+],
+[
+"Signal timing",
+5
+],
+[
+"Events, other",
+5
+]
+],
+"pilot_area": "North-West Delhi",
+"merges": [
+"Mukarba Chowk",
+"Madhuban Chowk",
+"Britannia Chowk",
+"Peeragarhi",
+"Azadpur Chowk",
+"Netaji Subhash Place"
+],
+"next": [
+[
+"Waterlogging",
+"monsoon underpasses"
+],
+[
+"Encroachment",
+"carts, e-rickshaws"
+],
+[
+"Buses at junctions",
+"badly placed stops"
+],
+[
+"Weddings, marches",
+"season-night jams"
+],
+[
+"Stray cattle",
+"calls to police"
+]
+],
+"tim_ratio": "4",
+"nhai": "1033",
+"assets": [
+[
+"Rule 167A cameras",
+"132 cities",
+"Never clear"
+],
+[
+"Delhi ITMS plan",
+"₹1,789 Cr",
+"Detects only"
+],
+[
+"Police cranes",
+"76 in Delhi",
+"Phone call"
+],
+[
+"Map apps",
+"Most phones",
+"Learn late"
+],
+[
+"NHAI 1033",
+"National roads",
+"Waits for calls"
+],
+[
+"Maruti service",
+"6,000+ sites",
+"Helps callers"
+]
+],
+"lit_ramp": "Ramp signals only (US)",
+"lit_stall": "Stalls, crashes: F1 0.95 (US)",
+"lit_queue": "No verified benchmark yet",
+"evidence": [
+[
+"Ramp meters",
+"Minnesota, US, 2000",
+"meters off: freeway time +22%"
+],
+[
+"Quick clearance",
+"US FHWA guidance",
+"1 min blocked: 4 min of delay"
+],
+[
+"Tow patrols",
+"US freeway patrols",
+"benefit-cost 2 to 36 per 1"
+],
+[
+"Map closure feeds",
+"Google Maps India",
+"police of 18 cities feed it"
+]
+],
+"parity": {
+"cols": [
+"Cause",
+"Clears",
+"Merges",
+"Loop"
+],
+"rows": [
+[
+"PRAVAH",
+"Yes",
+"Yes",
+"Yes",
+"Yes"
+],
+[
+"ITMS vendors",
+"Part",
+"No",
+"No",
+"No"
+],
+[
+"Google Maps",
+"Part",
+"No",
+"No",
+"Part"
+],
+[
+"NHAI ATMS",
+"Part",
+"Part",
+"No",
+"Part"
+],
+[
+"Tow apps",
+"No",
+"Yes",
+"No",
+"No"
+]
+]
+},
+"maruti_outlets": "6,000+",
+"quotes": [
+[
+"Crane could not remove due to loaded. Likely to remove after AM",
+"Delhi Traffic Police",
+"Traffic alert on X, heavy vehicle breakdown on Ring Road",
+"2026-10-17",
+"S1800"
+],
+[
+"traffic of approx 8-9 lanes is converging into 3 lanes at a single point on Old Barapulah flyover",
+"Delhi Police",
+"Post on X on the Barapullah merge",
+"2026-10-05",
+"S1802"
+],
+[
+"Traffic personnel have been deployed at the merging points to regulate vehicle movement",
+"Delhi Traffic Police",
+"Post on X on the Barapullah merge",
+"2026-10-05",
+"S1804"
+]
+],
+"choke_share": "65",
+"wave_rows": [
+[
+"Wave 1, 2027",
+"Delhi, Haryana"
+],
+[
+"Wave 2, 2028",
+"Karnataka, Maharashtra, Tamil Nadu and more"
+],
+[
+"Wave 3, 2029 on",
+"Andhra Pradesh, Bihar, Chandigarh and more"
+]
+],
+"datasets": [
+[
+"IISc UVH-26",
+"26,646 images",
+"CC BY 4.0",
+"Vehicle detection"
+],
+[
+"IIIT-H IDD",
+"10,004 images",
+"Research",
+"Road scenes"
+],
+[
+"OpenStreetMap",
+"Delhi roads",
+"ODbL",
+"Twin, routing"
+],
+[
+"SUMO",
+"Simulator",
+"EPL 2.0",
+"Merge twin"
+],
+[
+"OSRM",
+"Router",
+"BSD-2",
+"Nearest help"
+],
+[
+"Public CCTV clips",
+"Recorded video",
+"Per source",
+"Stop timer tests"
+]
+],
+"url": "https://harshkawatra11.github.io/nsut-innovators-court/pravah-research.pdf",
+"n_inputs": "34",
+"n_datasets": "6",
+"h": {
+"2": "A city jam often starts at one spot; PRAVAH gets it cleared using city cameras, with a modelled ₹28.9 of road-user value per ₹1 in a pilot",
+"3": "A lane blocked for 45 minutes leaves about 675 vehicles queued, so the minutes from seeing a stop to clearing it set the jam",
+"4": "PRAVAH names the cause of each jam, proposes the fix, and an officer approves it in one tap, aiming to clear a breakdown in 20 minutes, not 45",
+"5": "Each fix borrows published practice: ramp metering, quick towing and map feeds; modelled, a 20-minute clear cuts breakdown delay by 80%",
+"6": "Every module starts from public data or open tools, so we plan a working prototype on one laptop in the eleven days of Round 2",
+"7": "A modelled North-West Delhi pilot gives road users ₹28.9 of value per rupee and 15.5 lakh person-hours a year in the base case",
+"8": "Cities, highways, Maruti and tow crews are planned payers: a ₹36 Cr serviceable market, with modelled margin rising from 31% to 60%",
+"9": "PRAVAH scales from 26 Delhi sites to India's 132 camera cities in three horizons, and every risk has a named control",
+"10": "The numbers behind the case: 34 impact-model inputs, 6 public datasets and tools, and a sensitivity test on every input that matters"
+},
+"src": {
+"1": "Brand marks identify bodies referenced in the analysis; no endorsement or partnership is implied | Maruti Suzuki Innovation x IIT Bombay E-Summit x I Hack problem statement",
+"2": "TomTom Traffic Index 2025 | BCG for Uber 2018 | FHWA sources of congestion | MoRTH Rule 167A | Team estimate on stated assumptions",
+"3": "TomTom Traffic Index 2025 | BCG for Uber 2018 | FHWA | Delhi Traffic Police advisories | NHAI | Maruti Suzuki | Team queue model on stated assumptions",
+"4": "Team design rules and worked example on the stated queue model | Delhi Traffic Police | NHAI | Google Maps and Mappls public documentation",
+"5": "Minnesota ramp-meter study | FHWA traffic incident management | Kim and Mauborgne (ERRC) | Wardley mapping | Team estimate on stated assumptions",
+"6": "IISc UVH-26 (arXiv 2511.02563) | IIIT-H IDD | SUMO | OpenStreetMap | OSRM | published ramp-metering and incident-detection studies | team targets",
+"7": "Team benefit-cost estimate on a minute-by-minute queue model | TomTom 2025 | value-of-time and fuel studies for India",
+"8": "Team market estimate, bottom-up by named counts | Smart Cities Mission | NHAI | Maruti Suzuki | Indian SaaS benchmarks | company websites",
+"9": "MoRTH Rule 167A and SOP 2025 | DPDP Act 2023 | NHAI | team plan and rollout logic",
+"10": "Team estimate on stated assumptions | dataset cards and licences as published | the full research document lists every source",
+"11": "PRAVAH | Junction Intelligence for Indian Roads | Round 1 submission"
+},
+"must": [
+"PRAVAH",
+"THANK YOU",
+"CONCLUSIVELY",
+"THEREFORE",
+"Harsh Kawatra",
+"₹28.9",
+"READ THE FULL RESEARCH"
+]
+}

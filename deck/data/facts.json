@@ -1,0 +1,367 @@
+{
+ "frozen": false,
+ "research_url": {
+  "v": "https://harshkawatra11.github.io/nsut-innovators-court/pravah-research.pdf",
+  "status": "VERIFIED",
+  "note": "GitHub Pages, user asked 27 Nov"
+ },
+ "team": {
+  "v": [
+   [
+    "Harsh Kawatra",
+    "Delhi Technological University (DTU)",
+    "Team Leader"
+   ]
+  ],
+  "status": "VERIFIED"
+ },
+ "tomtom": {
+  "v": [
+   [
+    "Bengaluru",
+    36.2
+   ],
+   [
+    "Kolkata",
+    35.3
+   ],
+   [
+    "Pune",
+    33.3
+   ],
+   [
+    "Mumbai",
+    28.9
+   ],
+   [
+    "Delhi",
+    24.0
+   ]
+  ],
+  "status": "VERIFIED",
+  "src": "S004",
+  "note": "min per 10 km, rush hour, TomTom Traffic Index 2025; carried from v2"
+ },
+ "cong_cost": {
+  "v": "₹1.44 lakh Cr",
+  "status": "VERIFIED",
+  "src": "S014",
+  "note": "BCG for Uber 2018, four metros, a year"
+ },
+ "cities167": {
+  "v": "132",
+  "status": "VERIFIED",
+  "src": "S019"
+ },
+ "lit_det": {
+  "v": "0.54 mAP50:95, 14 classes",
+  "status": "VERIFIED",
+  "src": "S201",
+  "note": "RT-DETR-S all 14 classes 0.5362, the small model we start from"
+ },
+ "mix": {
+  "v": [
+   [
+    "2W",
+    40
+   ],
+   [
+    "Car",
+    38
+   ],
+   [
+    "3W",
+    8
+   ],
+   [
+    "Bus",
+    4
+   ],
+   [
+    "Truck",
+    10
+   ]
+  ],
+  "status": "ASSUMP",
+  "src": "S460",
+  "note": "carried from v2 twin design"
+ },
+ "n1_sources": {
+  "v": [
+   [
+    "Bottlenecks",
+    40
+   ],
+   [
+    "Crashes, breakdowns",
+    25
+   ],
+   [
+    "Bad weather",
+    15
+   ],
+   [
+    "Work zones",
+    10
+   ],
+   [
+    "Signal timing",
+    5
+   ],
+   [
+    "Events, other",
+    5
+   ]
+  ],
+  "status": "VERIFIED",
+  "src": "S1000",
+  "note": "FHWA national composite (US). FHWA labels: Bottlenecks, Traffic Incidents, Bad Weather, Work Zones, Poor Signal Timing, Special Events/Other"
+ },
+ "n1_pilot_area": {
+  "v": "North-West Delhi",
+  "status": "ASSUMP",
+  "src": "S1005",
+  "note": "used as the wider north-west of the city (police districts North-West, Rohini, Outer and West edge not verified point by point); six recurring jam points found there"
+ },
+ "n1_merges": {
+  "v": [
+   "Mukarba Chowk",
+   "Madhuban Chowk",
+   "Britannia Chowk",
+   "Peeragarhi",
+   "Azadpur Chowk",
+   "Netaji Subhash Place"
+  ],
+  "status": "ASSUMP",
+  "src": "S1005",
+  "note": "each is a sourced recurring jam point (S1003 to S1009); that merging causes the jam is not proven by any source, the pilot survey must confirm it. Do not label them 'proven merge chokes'"
+ },
+ "n1_next": {
+  "v": [
+   [
+    "Waterlogging",
+    "monsoon underpasses"
+   ],
+   [
+    "Encroachment",
+    "carts, e-rickshaws"
+   ],
+   [
+    "Buses at junctions",
+    "badly placed stops"
+   ],
+   [
+    "Weddings, marches",
+    "season-night jams"
+   ],
+   [
+    "Stray cattle",
+    "calls to police"
+   ]
+  ],
+  "status": "ASSUMP",
+  "src": "S1021",
+  "note": "team ranking by evidence of frequency and duration in Delhi (S1002, S1007, S1010, S1020 to S1023); no study ranks these causes"
+ },
+ "n2_tim_ratio": {
+  "v": "4",
+  "status": "VERIFIED",
+  "src": "S1200",
+  "note": "US FHWA rule of thumb, freeway lane blocked in peak use: about 4 min of delay or queue per min blocked; also S1201. Say US and rule of thumb"
+ },
+ "n2_nhai": {
+  "v": "1033",
+  "status": "VERIFIED",
+  "src": "S1227",
+  "note": "24x7 national highway helpline over 1.46 lakh km; about 15,000 calls a day (S1226)"
+ },
+ "n2_assets": {
+  "v": [
+   [
+    "Rule 167A cameras",
+    "132 cities",
+    "Never clear"
+   ],
+   [
+    "Delhi ITMS plan",
+    "₹1,789 Cr",
+    "Detects only"
+   ],
+   [
+    "Police cranes",
+    "76 in Delhi",
+    "Phone call"
+   ],
+   [
+    "Map apps",
+    "Most phones",
+    "Learn late"
+   ],
+   [
+    "NHAI 1033",
+    "National roads",
+    "Waits for calls"
+   ],
+   [
+    "Maruti service",
+    "6,000+ sites",
+    "Helps callers"
+   ]
+  ],
+  "status": "ASSUMP",
+  "src": "S1805",
+  "note": "N2 plus N4 outlet count and N5 Delhi ITMS approval"
+ },
+ "n3_lit_ramp": {
+  "v": "Ramp signals only (US)",
+  "status": "VERIFIED",
+  "src": "S1400",
+  "note": "Twin Cities 2000 shutdown, peak freeway travel time on tested corridors; US freeway ramp meters, not an Indian merge."
+ },
+ "n3_lit_stall": {
+  "v": "Stalls, crashes: F1 0.95 (US)",
+  "status": "VERIFIED",
+  "src": "S1416",
+  "note": "AI City 2021 Track 4 winner, Iowa DOT highway video, F1 0.9524, onset RMSE 5.31 s; covers stalls and crashes together. Not Indian traffic."
+ },
+ "n3_lit_queue": {
+  "v": "No verified benchmark yet",
+  "status": "ASSUMP",
+  "src": "",
+  "note": "NOT FOUND: web search budget ran out before any queue-length query. Do not show an accuracy number; measure it on the twin."
+ },
+ "n3_evidence": {
+  "v": [
+   [
+    "Ramp meters",
+    "Minnesota, US, 2000",
+    "meters off: freeway time +22%"
+   ],
+   [
+    "Quick clearance",
+    "US FHWA guidance",
+    "1 min blocked: 4 min of delay"
+   ],
+   [
+    "Tow patrols",
+    "US freeway patrols",
+    "benefit-cost 2 to 36 per 1"
+   ],
+   [
+    "Map closure feeds",
+    "Google Maps India",
+    "police of 18 cities feed it"
+   ]
+  ],
+  "status": "VERIFIED",
+  "src": "S1400",
+  "note": "Row sources in order: S1400, S1406 (peak-period freeway lane), S1408 (26 studies, 1994 to 2005), S1412 (Nov 2025)."
+ },
+ "n4_parity": {
+  "v": {
+   "cols": [
+    "Cause",
+    "Clears",
+    "Merges",
+    "Loop"
+   ],
+   "rows": [
+    [
+     "PRAVAH",
+     "Yes",
+     "Yes",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "ITMS vendors",
+     "Part",
+     "No",
+     "No",
+     "No"
+    ],
+    [
+     "Google Maps",
+     "Part",
+     "No",
+     "No",
+     "Part"
+    ],
+    [
+     "NHAI ATMS",
+     "Part",
+     "Part",
+     "No",
+     "Part"
+    ],
+    [
+     "Tow apps",
+     "No",
+     "Yes",
+     "No",
+     "No"
+    ]
+   ]
+  },
+  "status": "VERIFIED",
+  "src": "S1609",
+  "note": "Team ratings from public pages: ITMS S1605 S1606; Maps S1607 S1608; NHAI S1609; tow apps S1610. No = no public evidence found. PRAVAH row is the design, not a built product."
+ },
+ "n4_maruti_outlets": {
+  "v": "6,000+",
+  "status": "VERIFIED",
+  "src": "S1601",
+  "note": "6,000th service touchpoint, 9 Jul 2026, 3,000+ cities and towns. FY26 year-end (31 Mar 2026) was 5,926 (S1602, S1600). n2_assets row Maruti service should read 6,000+ sites."
+ },
+ "n5_quotes": {
+  "v": [
+   [
+    "Crane could not remove due to loaded. Likely to remove after AM",
+    "Delhi Traffic Police",
+    "Traffic alert on X, heavy vehicle breakdown on Ring Road",
+    "2026-10-17",
+    "S1800"
+   ],
+   [
+    "traffic of approx 8-9 lanes is converging into 3 lanes at a single point on Old Barapulah flyover",
+    "Delhi Police",
+    "Post on X on the Barapullah merge",
+    "2026-10-05",
+    "S1802"
+   ],
+   [
+    "Traffic personnel have been deployed at the merging points to regulate vehicle movement",
+    "Delhi Traffic Police",
+    "Post on X on the Barapullah merge",
+    "2026-10-05",
+    "S1804"
+   ]
+  ],
+  "status": "VERIFIED",
+  "src": "S1800, S1802, S1804",
+  "note": "Verbatim as reproduced by the press, source spelling kept; original X posts not opened. No MoRTH or Maruti quote on this topic found."
+ },
+ "waves": {
+  "v": {
+   "Delhi": 1,
+   "Haryana": 1,
+   "Karnataka": 2,
+   "Maharashtra": 2,
+   "Telangana": 2,
+   "Tamil Nadu": 2,
+   "Uttar Pradesh": 2,
+   "Gujarat": 3,
+   "Rajasthan": 3,
+   "West Bengal": 3,
+   "Punjab": 3,
+   "Kerala": 3,
+   "Madhya Pradesh": 3,
+   "Andhra Pradesh": 3,
+   "Odisha": 3,
+   "Bihar": 3,
+   "Chandigarh": 3
+  },
+  "status": "ASSUMP",
+  "note": "wave 1 Delhi NCR (pilot, Maruti home region), wave 2 metros with command centres, wave 3 other camera cities"
+ }
+}

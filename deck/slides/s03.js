@@ -1,0 +1,26 @@
+{ const s = await figma.getNodeByIdAsync("S3");
+skeleton(s,2,1,"PROBLEM RELEVANCE AND USER NEED","S03 · THE PROBLEM",V.h["3"],V.src["3"]);
+const e1=exh(s,48,238,600,352,"3.1","MINUTES TO DRIVE 10 KM, RUSH HOUR, 2025",{accent:C.red});
+vbars(e1,14,48,572,236,V.tomtom.map((c,i)=>({label:c[0],value:c[1],text:c[1].toFixed(1),color:i<2?C.red:C.navy})),{max:40,bw:66});
+note(e1,14,294,572,"Four metros ","lose "+V.cong_cost+" a year to jams (BCG).",{bar:C.red,lc:"R"});
+const e2=exh(s,660,238,600,352,"3.2","WHERE CONGESTION COMES FROM (%, US DATA)",{accent:C.red});
+hbars(e2,14,50,572,V.sources.map((r,i)=>({label:r[0],value:r[1],text:r[1]+"%",color:i<2?C.red:(i===4?C.blue:C.mute),lf:i<2?"tabB":"tabS"})),{lw:230,rh:40,bh:22,vw:60,max:45});
+note(e2,14,294,572,"PRAVAH targets ",V.choke_share+"%: bottlenecks and incidents.",{bar:C.red,lc:"R"});
+const e3=exh(s,1272,238,600,352,"3.3","ONE BLOCKED LANE: VEHICLES QUEUED",{accent:C.red,reserve:96}); pill(e3,0,10,"MODEL",{right:586});
+const XL=V.trace[0].map((_,i)=>i%6===0?(i*5)+" min":"");
+const g3=lineC(e3,14,50,572,236,[{values:V.trace[0],color:C.red},{values:V.trace[1],color:C.green}],XL,{min:0,max:700,ticks:[350,700],padL:56,padR:30});
+txt(e3,g3.X(10)+10,g3.Y(V.trace[0][9])-8,V.min_today+"-min block",{f:"tabB",size:21,color:C.red});
+txt(e3,g3.X(6)+6,g3.Y(200),V.min_pravah+"-min block",{f:"tabB",size:21,color:C.greenD});
+note(e3,14,294,572,"Clear in "+V.min_pravah+" min: ",V.block_cut_pct+"% less delay. DTC targets 15.",{bar:C.green,lc:"G"});
+const e4=exh(s,48,602,600,352,"3.4","FIVE WHYS: ONE TYPICAL EVENING JAM",{accent:C.red});
+["A bus breaks down where two roads merge","One lane is lost; both roads squeeze into one","Noticing it waits for a call or a passing officer","The nearest crane is not told, so it comes late","Root cause: no one owns the minutes from stop to clear"].forEach((w,i)=>{ const y=54+58*i;
+  if(i===4) rect(e4,8,y-4,584,60,C.amberT,{name:"ROOTFILL"});
+  badge(e4,30,y+14,28,i+1,i===4?C.amberD:C.red,C.paper); txt(e4,56,y,w,{f:i===4?"bold":"semi",size:21,w:528}); });
+const e5=exh(s,660,602,600,352,"3.5","WHAT A ROAD CARRIES WHEN IT CHOKES (VEH/H)",{accent:C.red,reserve:96}); pill(e5,0,10,"MODEL",{right:586});
+hbars(e5,14,54,572,V.flow.map((r,i)=>({label:r[0],value:r[1],text:ind0(r[1]),color:i%2?C.red:C.navy})),{lw:220,rh:48,bh:26,vw:76,max:3800});
+note(e5,14,262,572,"A blocked lane ","removes more than half the road; a bad merge removes a slice every peak.",{bar:C.red,lc:"R"});
+const e6=exh(s,1272,602,600,352,"3.6","WHAT INDIA OWNS, AND WHERE IT STOPS",{accent:C.amber});
+table(e6,14,48,[216,164,192],["Asset","Scale","Stops at"],V.assets.map(r=>[r[0],r[1],r[2]]),{hh:34,rh:34,size:20,name:"assets",cell:(i,j)=>j===2?{tc:C.red,b:true}:null});
+note(e6,14,290,572,"The gap: ","no public camera-to-crane link found.",{bar:C.amber,lc:"A"});
+concl(s,"CONCLUSIVELY",[["India does not lack cameras or cranes. ","Y"],["It lacks the few minutes that link the camera that sees a stop to the crane that clears it.",""]]);
+results.push({slide:s.id,total:s.findAll(()=>true).length}); }

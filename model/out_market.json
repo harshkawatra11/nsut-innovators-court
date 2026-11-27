@@ -1,0 +1,103 @@
+{
+ "layers": [
+  [
+   "Cities (sites)",
+   101.2,
+   21.2,
+   3.8
+  ],
+  [
+   "Highways (km)",
+   157.9,
+   9.2,
+   0.9
+  ],
+  [
+   "Maruti (assists)",
+   1.7,
+   0.7,
+   0.2
+  ],
+  [
+   "Tow and JCB (jobs)",
+   15.0,
+   4.5,
+   0.5
+  ]
+ ],
+ "tam_cr": 276,
+ "sam_cr": 36,
+ "som_cr": 5.3,
+ "sam_cities": 7,
+ "sam_sites": 1129,
+ "rev": [
+  [
+   0.49,
+   0.0,
+   0.0,
+   0.01,
+   0.5
+  ],
+  [
+   1.5,
+   0.18,
+   0.04,
+   0.12,
+   1.84
+  ],
+  [
+   3.75,
+   0.9,
+   0.18,
+   0.45,
+   5.28
+  ],
+  [
+   8.44,
+   2.4,
+   0.38,
+   1.2,
+   12.41
+  ],
+  [
+   15.0,
+   4.5,
+   0.6,
+   2.4,
+   22.5
+  ]
+ ],
+ "unit": {
+  "acv_cr": 1.8,
+  "gm1": 0.306,
+  "gm3": 0.597,
+  "cac_lakh": 60.0,
+  "payback_m": 13.1,
+  "ltv_cr": 4.06,
+  "ltv_cac": 6.8,
+  "compute1_lakh": 1.05,
+  "compute3_lakh": 0.53
+ },
+ "tiers": [
+  [
+   "Pilot",
+   "₹0",
+   "90 days, 26 sites, shadow mode"
+  ],
+  [
+   "Site",
+   "₹1.8 L",
+   "per merge or segment a year, hosting in"
+  ],
+  [
+   "Highway",
+   "₹30,000",
+   "per km a year; price untested"
+  ],
+  [
+   "Assist",
+   "₹150",
+   "per breakdown routed for Maruti"
+  ]
+ ]
+}
